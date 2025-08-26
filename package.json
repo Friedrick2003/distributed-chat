@@ -1,0 +1,15 @@
+{
+  "name": "distributed-chat",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:chat": "npm --workspace apps/chat-service run dev",
+    "dev:file": "npm --workspace apps/file-service run dev",
+    "dev:web": "npm --workspace apps/web-client run dev",
+    "dev": "npm-run-all -p dev:chat dev:file dev:web"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.4.5"
+  }
+}
